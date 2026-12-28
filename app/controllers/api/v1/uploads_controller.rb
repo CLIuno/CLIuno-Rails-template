@@ -35,7 +35,7 @@ module Api
         File.binwrite(target.join(filename), file.read)
 
         # Absolute so a frontend on another origin can use it straight as an image source.
-        base = (ENV["PUBLIC_BASE_URL"].presence || request.base_url).sub(%r{/+\z}, "")
+        base = (ENV["PUBLIC_BASE_URL"].presence || request.base_url).delete_suffix("/")
         render_success({ url: "#{base}/uploads/#{filename}", filename: filename },
                        "Image uploaded", :created)
       end
