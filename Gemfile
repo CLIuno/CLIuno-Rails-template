@@ -11,7 +11,7 @@ gem "puma", ">= 5.0"
 gem "bcrypt", "~> 3.1.7"
 
 # JWT for API token authentication
-gem "jwt", "~> 3.3"
+gem "jwt", "~> 3.5"
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
 gem "tzinfo-data", platforms: %i[windows jruby]
@@ -44,7 +44,7 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 end
 
-gem "rotp", "~> 6.3"
+gem "rotp", "~> 6.4"
 
 # Formerly default gems, extracted from the stdlib — declare them explicitly so
 # Bundler installs them into the bundle on Ruby 3.4+ (mail/actionmailer need net-smtp).
